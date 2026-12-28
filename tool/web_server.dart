@@ -3,7 +3,7 @@ import 'dart:io';
 
 import 'package:http/http.dart' as http;
 import 'package:path/path.dart' as p;
-import 'package:vitrine_shot/features/composer/infrastructure/claude_messages.dart';
+import 'package:screen_play_store/features/composer/infrastructure/claude_messages.dart';
 
 const _types = {
   '.html': 'text/html; charset=utf-8',

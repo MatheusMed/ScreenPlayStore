@@ -2,9 +2,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:vitrine_shot/app/app.dart';
-import 'package:vitrine_shot/app/providers.dart';
-import 'package:vitrine_shot/features/imaging/application/image_import.dart';
+import 'package:screen_play_store/app/app.dart';
+import 'package:screen_play_store/app/providers.dart';
+import 'package:screen_play_store/features/imaging/application/image_import.dart';
 
 
 import '../helpers/flow.dart';
@@ -74,7 +74,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(app.settings.values['cloud'], isNull);
     final box = ProviderScope.containerOf(
-      tester.element(find.byType(VitrineShotApp)),
+      tester.element(find.byType(ScreenPlayStoreApp)),
     );
     await box.read(settingsProvider.notifier).setLanguage('en');
     await tester.pumpAndSettle();

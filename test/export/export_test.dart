@@ -6,19 +6,19 @@ import 'package:archive/archive.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
-import 'package:vitrine_shot/app/providers.dart';
-import 'package:vitrine_shot/features/document/domain/shot_document.dart';
-import 'package:vitrine_shot/features/export/application/export_controller.dart';
-import 'package:vitrine_shot/features/export/application/export_service.dart';
-import 'package:vitrine_shot/features/export/domain/export_naming.dart';
-import 'package:vitrine_shot/features/export/domain/file_gateway.dart';
-import 'package:vitrine_shot/features/export/infrastructure/write_files.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_core.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_probe.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/dart_image_core.dart';
-import 'package:vitrine_shot/features/projects/domain/project.dart';
-import 'package:vitrine_shot/features/specs/domain/play_store_specs.dart';
-import 'package:vitrine_shot/features/specs/domain/store_validator.dart';
+import 'package:screen_play_store/app/providers.dart';
+import 'package:screen_play_store/features/document/domain/shot_document.dart';
+import 'package:screen_play_store/features/export/application/export_controller.dart';
+import 'package:screen_play_store/features/export/application/export_service.dart';
+import 'package:screen_play_store/features/export/domain/export_naming.dart';
+import 'package:screen_play_store/features/export/domain/file_gateway.dart';
+import 'package:screen_play_store/features/export/infrastructure/write_files.dart';
+import 'package:screen_play_store/features/imaging/domain/image_core.dart';
+import 'package:screen_play_store/features/imaging/domain/image_probe.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/dart_image_core.dart';
+import 'package:screen_play_store/features/projects/domain/project.dart';
+import 'package:screen_play_store/features/specs/domain/play_store_specs.dart';
+import 'package:screen_play_store/features/specs/domain/store_validator.dart';
 
 import '../helpers/fakes.dart';
 import '../helpers/fixtures.dart';
@@ -225,7 +225,7 @@ void main() {
   });
 
   test('gravação em pasta: grava, e avisa quando o disco recusa', () async {
-    final dir = await Directory.systemTemp.createTemp('vitrine');
+    final dir = await Directory.systemTemp.createTemp('sps');
     addTearDown(() => dir.delete(recursive: true));
     final file = ExportedFile('a.png', Uint8List.fromList([9, 9]));
     await writeFilesTo(dir.path, [file]);

@@ -29,7 +29,7 @@ extension type _Reply._(JSObject _) implements JSObject {
 Future<RustRunner?> openRust() async {
   final web.Worker worker;
   try {
-    worker = web.Worker('vitrine_core/worker.js'.toJS);
+    worker = web.Worker('image_core/worker.js'.toJS);
   } on Object {
     return null;
   }

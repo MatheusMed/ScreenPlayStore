@@ -7,14 +7,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:vitrine_shot/app/app.dart';
-import 'package:vitrine_shot/app/providers.dart';
-import 'package:vitrine_shot/features/analysis/infrastructure/pp_ocr_engine.dart';
-import 'package:vitrine_shot/features/editor/presentation/editor_canvas.dart';
-import 'package:vitrine_shot/features/imaging/application/image_import.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_core.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/dart_image_core.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/rust_image_core.dart';
+import 'package:screen_play_store/app/app.dart';
+import 'package:screen_play_store/app/providers.dart';
+import 'package:screen_play_store/features/analysis/infrastructure/pp_ocr_engine.dart';
+import 'package:screen_play_store/features/editor/presentation/editor_canvas.dart';
+import 'package:screen_play_store/features/imaging/application/image_import.dart';
+import 'package:screen_play_store/features/imaging/domain/image_core.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/dart_image_core.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/rust_image_core.dart';
 
 import '../test/helpers/fakes.dart';
 import '../test/helpers/rendered.dart';
@@ -79,7 +79,7 @@ void main() {
             return e;
           }),
         ],
-        child: const VitrineShotApp(),
+        child: const ScreenPlayStoreApp(),
       ),
     );
     await tester.pumpAndSettle();

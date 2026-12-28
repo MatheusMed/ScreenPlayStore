@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vitrine_shot/core/geometry.dart';
-import 'package:vitrine_shot/features/document/domain/shot_document.dart';
-import 'package:vitrine_shot/features/editor/application/editor_controller.dart';
-import 'package:vitrine_shot/features/editor/domain/layer_edit.dart';
-import 'package:vitrine_shot/features/render/text_layout.dart';
-import 'package:vitrine_shot/features/specs/domain/store_validator.dart';
+import 'package:screen_play_store/core/geometry.dart';
+import 'package:screen_play_store/features/document/domain/shot_document.dart';
+import 'package:screen_play_store/features/editor/application/editor_controller.dart';
+import 'package:screen_play_store/features/editor/domain/layer_edit.dart';
+import 'package:screen_play_store/features/render/text_layout.dart';
+import 'package:screen_play_store/features/specs/domain/store_validator.dart';
 
 import '../helpers/fixtures.dart';
 

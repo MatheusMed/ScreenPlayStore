@@ -2,8 +2,8 @@
 let core;
 
 async function load() {
-  const response = await fetch('vitrine_core.wasm');
-  if (!response.ok) throw new Error(`vitrine_core.wasm: ${response.status}`);
+  const response = await fetch('image_core.wasm');
+  if (!response.ok) throw new Error(`image_core.wasm: ${response.status}`);
   const module = await WebAssembly.compile(await response.arrayBuffer());
   return async () => (await WebAssembly.instantiate(module, {})).exports;
 }
@@ -11,24 +11,24 @@ async function load() {
 const instantiate = load();
 
 function run(op, params, data) {
-  const { memory, vitrine_alloc, vitrine_free, vitrine_run } = core;
+  const { memory, image_core_alloc, image_core_free, image_core_run } = core;
   const numbers = new Uint8Array(params.buffer, params.byteOffset, params.byteLength);
-  const p = vitrine_alloc(numbers.length);
-  const d = vitrine_alloc(data.length);
-  const n = vitrine_alloc(4);
+  const p = image_core_alloc(numbers.length);
+  const d = image_core_alloc(data.length);
+  const n = image_core_alloc(4);
   // A memória pode crescer a cada alocação: a visão é refeita antes do uso.
   new Uint8Array(memory.buffer).set(numbers, p);
   new Uint8Array(memory.buffer).set(data, d);
-  const out = vitrine_run(op, p, params.length, d, data.length, n);
+  const out = image_core_run(op, p, params.length, d, data.length, n);
   let result = null;
   if (out) {
     const length = new DataView(memory.buffer).getUint32(n, true);
     result = new Uint8Array(memory.buffer).slice(out, out + length);
-    vitrine_free(out, length);
+    image_core_free(out, length);
   }
-  vitrine_free(p, numbers.length);
-  vitrine_free(d, data.length);
-  vitrine_free(n, 4);
+  image_core_free(p, numbers.length);
+  image_core_free(d, data.length);
+  image_core_free(n, 4);
   return result;
 }
 

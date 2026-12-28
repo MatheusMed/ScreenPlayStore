@@ -1,12 +1,12 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:vitrine_shot/app/app.dart';
-import 'package:vitrine_shot/features/editor/presentation/editor_canvas.dart';
-import 'package:vitrine_shot/features/editor/presentation/editor_screen.dart';
-import 'package:vitrine_shot/features/imaging/application/image_import.dart';
-import 'package:vitrine_shot/features/projects/domain/project.dart';
-import 'package:vitrine_shot/features/projects/presentation/review_screen.dart';
+import 'package:screen_play_store/app/app.dart';
+import 'package:screen_play_store/features/editor/presentation/editor_canvas.dart';
+import 'package:screen_play_store/features/editor/presentation/editor_screen.dart';
+import 'package:screen_play_store/features/imaging/application/image_import.dart';
+import 'package:screen_play_store/features/projects/domain/project.dart';
+import 'package:screen_play_store/features/projects/presentation/review_screen.dart';
 
 import 'fakes.dart';
 import 'fixtures.dart';
@@ -36,7 +36,7 @@ Future<void> start(WidgetTester tester, [Size size = wide]) async {
   addTearDown(tester.view.reset);
   addTearDown(tester.platformDispatcher.clearLocalesTestValue);
   await tester.pumpWidget(
-    ProviderScope(overrides: app.overrides, child: const VitrineShotApp()),
+    ProviderScope(overrides: app.overrides, child: const ScreenPlayStoreApp()),
   );
   await tester.pumpAndSettle();
 }

@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'VitrineShot';
+  String get appTitle => 'ScreenPlayStore';
 
   @override
   String get homeEmptyTitle => 'Turn screenshots into store images';

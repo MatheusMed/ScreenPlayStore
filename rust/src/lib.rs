@@ -1,4 +1,4 @@
-//! Núcleo de imagem do VitrineShot.
+//! Núcleo de imagem do ScreenPlayStore.
 //!
 //! Uma única interface C, usada por `dart:ffi` no nativo e por um Web Worker
 //! na web. Os números vêm em `params` e os pixels em `data`.
@@ -67,16 +67,16 @@ pub fn run(op: u32, p: &[f64], d: &[u8]) -> Option<Vec<u8>> {
     }
 }
 
-/// Reserva `len` bytes. Devolva com [`vitrine_free`].
+/// Reserva `len` bytes. Devolva com [`image_core_free`].
 #[unsafe(no_mangle)]
-pub extern "C" fn vitrine_alloc(len: usize) -> *mut u8 {
+pub extern "C" fn image_core_alloc(len: usize) -> *mut u8 {
     Box::into_raw(vec![0u8; len].into_boxed_slice()) as *mut u8
 }
 
 /// # Safety
-/// `ptr` e `len` precisam vir de [`vitrine_alloc`] ou [`vitrine_run`].
+/// `ptr` e `len` precisam vir de [`image_core_alloc`] ou [`image_core_run`].
 #[unsafe(no_mangle)]
-pub unsafe extern "C" fn vitrine_free(ptr: *mut u8, len: usize) {
+pub unsafe extern "C" fn image_core_free(ptr: *mut u8, len: usize) {
     if !ptr.is_null() {
         drop(unsafe { Box::from_raw(std::ptr::slice_from_raw_parts_mut(ptr, len)) });
     }
@@ -87,7 +87,7 @@ pub unsafe extern "C" fn vitrine_free(ptr: *mut u8, len: usize) {
 /// # Safety
 /// Os ponteiros precisam ser válidos para os tamanhos informados.
 #[unsafe(no_mangle)]
-pub unsafe extern "C" fn vitrine_run(
+pub unsafe extern "C" fn image_core_run(
     op: u32,
     params: *const u8,
     params_len: usize,

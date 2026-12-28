@@ -1,6 +1,6 @@
 {
-    "name": "VitrineShot",
-    "short_name": "VitrineShot",
+    "name": "ScreenPlayStore",
+    "short_name": "ScreenPlayStore",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0b6e5f",

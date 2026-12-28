@@ -89,13 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "com.vitrineshot" "\0"
-            VALUE "FileDescription", "vitrine_shot" "\0"
+            VALUE "CompanyName", "com.screenplaystore" "\0"
+            VALUE "FileDescription", "screen_play_store" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "vitrine_shot" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 com.vitrineshot. All rights reserved." "\0"
-            VALUE "OriginalFilename", "vitrine_shot.exe" "\0"
-            VALUE "ProductName", "vitrine_shot" "\0"
+            VALUE "InternalName", "screen_play_store" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.screenplaystore. All rights reserved." "\0"
+            VALUE "OriginalFilename", "screen_play_store.exe" "\0"
+            VALUE "ProductName", "screen_play_store" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

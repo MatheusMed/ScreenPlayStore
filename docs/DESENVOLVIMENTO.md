@@ -1,6 +1,6 @@
 # Desenvolvimento
 
-Guia para compilar, testar e alterar o VitrineShot. A apresentação do projeto está no
+Guia para compilar, testar e alterar o ScreenPlayStore. A apresentação do projeto está no
 [README](../README.md).
 
 ## Requisitos
@@ -37,7 +37,7 @@ flutter run -d windows      # ou macos, linux, chrome, <id do aparelho>
 `storePassword`, `keyAlias` e `keyPassword`. Sem esse arquivo, o app é assinado
 com a chave de debug, que serve para testar, mas a Play Store recusa.
 
-**Núcleo Rust na web**: o WebAssembly compilado fica em `web/vitrine_core/`.
+**Núcleo Rust na web**: o WebAssembly compilado fica em `web/image_core/`.
 Depois de alterar `rust/`, gere de novo com `sh tool/build_wasm.sh`.
 
 ## Cabeçalhos da web

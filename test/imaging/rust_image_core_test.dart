@@ -1,9 +1,9 @@
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_core.dart';
-import 'package:vitrine_shot/features/imaging/domain/pixel_ops.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/rust_image_core.dart';
+import 'package:screen_play_store/features/imaging/domain/image_core.dart';
+import 'package:screen_play_store/features/imaging/domain/pixel_ops.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/rust_image_core.dart';
 
 import '../helpers/fixtures.dart';
 import 'image_core_contract.dart';

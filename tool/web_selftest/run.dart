@@ -45,7 +45,7 @@ Future<Map<String, dynamic>> _run(
     isolated: isolated,
     onResult: (b) async => done.complete(jsonDecode(b) as Map<String, dynamic>),
   );
-  final profile = await Directory.systemTemp.createTemp('vitrine_chrome');
+  final profile = await Directory.systemTemp.createTemp('sps_chrome');
   final log = StringBuffer();
   final browser = await Process.start(chrome, [
     '--headless=new',

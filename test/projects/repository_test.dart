@@ -2,8 +2,8 @@ import 'dart:typed_data';
 
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vitrine_shot/features/projects/domain/project.dart';
-import 'package:vitrine_shot/features/projects/infrastructure/app_database.dart';
+import 'package:screen_play_store/features/projects/domain/project.dart';
+import 'package:screen_play_store/features/projects/infrastructure/app_database.dart';
 
 import '../helpers/fixtures.dart';
 

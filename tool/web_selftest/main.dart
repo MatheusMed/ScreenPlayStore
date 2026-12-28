@@ -6,18 +6,18 @@ import 'dart:typed_data';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
-import 'package:vitrine_shot/app/app.dart';
-import 'package:vitrine_shot/app/providers.dart';
-import 'package:vitrine_shot/features/analysis/domain/layout_analysis.dart';
-import 'package:vitrine_shot/features/composer/domain/auto_composer.dart';
-import 'package:vitrine_shot/features/imaging/application/image_decoder.dart';
-import 'package:vitrine_shot/features/imaging/application/image_import.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_probe.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/dart_image_core.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/rust_image_core.dart';
-import 'package:vitrine_shot/features/projects/domain/project.dart';
-import 'package:vitrine_shot/features/render/text_layout.dart';
-import 'package:vitrine_shot/features/specs/domain/store_validator.dart';
+import 'package:screen_play_store/app/app.dart';
+import 'package:screen_play_store/app/providers.dart';
+import 'package:screen_play_store/features/analysis/domain/layout_analysis.dart';
+import 'package:screen_play_store/features/composer/domain/auto_composer.dart';
+import 'package:screen_play_store/features/imaging/application/image_decoder.dart';
+import 'package:screen_play_store/features/imaging/application/image_import.dart';
+import 'package:screen_play_store/features/imaging/domain/image_probe.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/dart_image_core.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/rust_image_core.dart';
+import 'package:screen_play_store/features/projects/domain/project.dart';
+import 'package:screen_play_store/features/render/text_layout.dart';
+import 'package:screen_play_store/features/specs/domain/store_validator.dart';
 import 'package:web/web.dart' as web;
 
 import '../../test/helpers/rendered.dart';
@@ -34,7 +34,7 @@ Future<void> main() async {
   FlutterError.onError = (d) => errors.add(d.exceptionAsString());
   final box = ProviderContainer();
   runApp(
-    UncontrolledProviderScope(container: box, child: const VitrineShotApp()),
+    UncontrolledProviderScope(container: box, child: const ScreenPlayStoreApp()),
   );
   try {
     await _run(box, out).timeout(const Duration(seconds: 100));

@@ -2,11 +2,11 @@ import 'dart:io';
 import 'dart:ui' as ui;
 
 import 'package:flutter/services.dart';
-import 'package:vitrine_shot/core/geometry.dart';
-import 'package:vitrine_shot/features/document/domain/shot_document.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_core.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/dart_image_core.dart';
-import 'package:vitrine_shot/features/specs/domain/play_store_specs.dart';
+import 'package:screen_play_store/core/geometry.dart';
+import 'package:screen_play_store/features/document/domain/shot_document.dart';
+import 'package:screen_play_store/features/imaging/domain/image_core.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/dart_image_core.dart';
+import 'package:screen_play_store/features/specs/domain/play_store_specs.dart';
 
 /// Carrega as fontes reais, para medir o texto como no app.
 Future<void> loadAppFonts() async {

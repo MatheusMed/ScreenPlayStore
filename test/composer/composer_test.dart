@@ -1,15 +1,15 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vitrine_shot/core/geometry.dart';
-import 'package:vitrine_shot/features/analysis/domain/screen_analysis.dart';
-import 'package:vitrine_shot/features/composer/domain/auto_composer.dart';
-import 'package:vitrine_shot/features/composer/domain/phrase_engine.dart';
-import 'package:vitrine_shot/features/document/domain/screenshot_geometry.dart';
-import 'package:vitrine_shot/features/document/domain/shot_document.dart';
-import 'package:vitrine_shot/features/projects/domain/project.dart';
-import 'package:vitrine_shot/features/render/text_layout.dart';
-import 'package:vitrine_shot/features/specs/domain/play_store_specs.dart';
-import 'package:vitrine_shot/features/specs/domain/store_validator.dart';
-import 'package:vitrine_shot/features/specs/domain/text_policy.dart';
+import 'package:screen_play_store/core/geometry.dart';
+import 'package:screen_play_store/features/analysis/domain/screen_analysis.dart';
+import 'package:screen_play_store/features/composer/domain/auto_composer.dart';
+import 'package:screen_play_store/features/composer/domain/phrase_engine.dart';
+import 'package:screen_play_store/features/document/domain/screenshot_geometry.dart';
+import 'package:screen_play_store/features/document/domain/shot_document.dart';
+import 'package:screen_play_store/features/projects/domain/project.dart';
+import 'package:screen_play_store/features/render/text_layout.dart';
+import 'package:screen_play_store/features/specs/domain/play_store_specs.dart';
+import 'package:screen_play_store/features/specs/domain/store_validator.dart';
+import 'package:screen_play_store/features/specs/domain/text_policy.dart';
 
 import '../helpers/fixtures.dart';
 import '../helpers/screens.dart';

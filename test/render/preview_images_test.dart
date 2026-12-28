@@ -1,8 +1,8 @@
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vitrine_shot/features/document/domain/shot_document.dart';
-import 'package:vitrine_shot/features/render/preview_images.dart';
+import 'package:screen_play_store/features/document/domain/shot_document.dart';
+import 'package:screen_play_store/features/render/preview_images.dart';
 
 import '../helpers/fixtures.dart';
 

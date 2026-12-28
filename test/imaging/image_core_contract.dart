@@ -3,12 +3,12 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
-import 'package:vitrine_shot/core/color_math.dart';
-import 'package:vitrine_shot/core/geometry.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_core.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_probe.dart';
-import 'package:vitrine_shot/features/imaging/domain/pixel_ops.dart';
-import 'package:vitrine_shot/features/specs/domain/store_validator.dart';
+import 'package:screen_play_store/core/color_math.dart';
+import 'package:screen_play_store/core/geometry.dart';
+import 'package:screen_play_store/features/imaging/domain/image_core.dart';
+import 'package:screen_play_store/features/imaging/domain/image_probe.dart';
+import 'package:screen_play_store/features/imaging/domain/pixel_ops.dart';
+import 'package:screen_play_store/features/specs/domain/store_validator.dart';
 
 import '../helpers/fixtures.dart';
 

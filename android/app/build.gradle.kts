@@ -12,7 +12,7 @@ val keys = Properties().apply {
 }
 
 android {
-    namespace = "com.vitrineshot.vitrine_shot"
+    namespace = "com.screenplaystore.screen_play_store"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -22,7 +22,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.vitrineshot.vitrine_shot"
+        applicationId = "com.screenplaystore.screen_play_store"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

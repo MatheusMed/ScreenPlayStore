@@ -3,17 +3,17 @@ import 'dart:typed_data';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart';
-import 'package:vitrine_shot/app/providers.dart';
-import 'package:vitrine_shot/core/geometry.dart';
-import 'package:vitrine_shot/features/analysis/domain/ocr_engine.dart';
-import 'package:vitrine_shot/features/analysis/domain/screen_analysis.dart';
-import 'package:vitrine_shot/features/export/application/export_service.dart';
-import 'package:vitrine_shot/features/export/domain/file_gateway.dart';
-import 'package:vitrine_shot/features/imaging/application/image_import.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_core.dart';
-import 'package:vitrine_shot/features/projects/domain/project.dart';
-import 'package:vitrine_shot/features/projects/domain/project_repository.dart';
-import 'package:vitrine_shot/features/settings/domain/settings_store.dart';
+import 'package:screen_play_store/app/providers.dart';
+import 'package:screen_play_store/core/geometry.dart';
+import 'package:screen_play_store/features/analysis/domain/ocr_engine.dart';
+import 'package:screen_play_store/features/analysis/domain/screen_analysis.dart';
+import 'package:screen_play_store/features/export/application/export_service.dart';
+import 'package:screen_play_store/features/export/domain/file_gateway.dart';
+import 'package:screen_play_store/features/imaging/application/image_import.dart';
+import 'package:screen_play_store/features/imaging/domain/image_core.dart';
+import 'package:screen_play_store/features/projects/domain/project.dart';
+import 'package:screen_play_store/features/projects/domain/project_repository.dart';
+import 'package:screen_play_store/features/settings/domain/settings_store.dart';
 
 import 'fixtures.dart';
 

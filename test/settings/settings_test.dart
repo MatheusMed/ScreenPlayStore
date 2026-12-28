@@ -4,11 +4,11 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:vitrine_shot/app/providers.dart';
-import 'package:vitrine_shot/features/analysis/domain/screen_analysis.dart';
-import 'package:vitrine_shot/features/composer/infrastructure/claude_messages.dart';
-import 'package:vitrine_shot/features/composer/infrastructure/cloud_copywriter.dart';
-import 'package:vitrine_shot/features/projects/domain/project.dart';
+import 'package:screen_play_store/app/providers.dart';
+import 'package:screen_play_store/features/analysis/domain/screen_analysis.dart';
+import 'package:screen_play_store/features/composer/infrastructure/claude_messages.dart';
+import 'package:screen_play_store/features/composer/infrastructure/cloud_copywriter.dart';
+import 'package:screen_play_store/features/projects/domain/project.dart';
 
 import '../helpers/fakes.dart';
 

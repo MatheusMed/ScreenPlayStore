@@ -1,10 +1,10 @@
-# 📱 VitrineShot
+# 📱 ScreenPlayStore
 
 [![CI](https://github.com/MatheusMed/ScreenPlayStore/actions/workflows/ci.yml/badge.svg)](https://github.com/MatheusMed/ScreenPlayStore/actions/workflows/ci.yml)
 
 **Transforme prints do seu app em imagens prontas para a Google Play.**
 
-Você envia as capturas de tela. O VitrineShot encontra a parte importante de cada
+Você envia as capturas de tela. O ScreenPlayStore encontra a parte importante de cada
 uma, escreve uma frase, monta o visual e exporta no tamanho exato que a loja pede.
 Tudo pode ser editado antes de exportar.
 

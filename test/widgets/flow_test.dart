@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:vitrine_shot/features/editor/presentation/editor_screen.dart';
+import 'package:screen_play_store/features/editor/presentation/editor_screen.dart';
 
 
 import '../helpers/flow.dart';

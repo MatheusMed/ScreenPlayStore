@@ -2,8 +2,8 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
-import 'package:vitrine_shot/features/imaging/domain/image_probe.dart';
-import 'package:vitrine_shot/features/specs/domain/store_validator.dart';
+import 'package:screen_play_store/features/imaging/domain/image_probe.dart';
+import 'package:screen_play_store/features/specs/domain/store_validator.dart';
 
 void main() {
   test('PNG com alfa é reconhecido', () {

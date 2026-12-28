@@ -1,8 +1,8 @@
-import 'package:vitrine_shot/core/geometry.dart';
-import 'package:vitrine_shot/features/analysis/domain/layout_analysis.dart';
-import 'package:vitrine_shot/features/analysis/domain/screen_analysis.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_core.dart';
-import 'package:vitrine_shot/features/imaging/domain/pixel_ops.dart';
+import 'package:screen_play_store/core/geometry.dart';
+import 'package:screen_play_store/features/analysis/domain/layout_analysis.dart';
+import 'package:screen_play_store/features/analysis/domain/screen_analysis.dart';
+import 'package:screen_play_store/features/imaging/domain/image_core.dart';
+import 'package:screen_play_store/features/imaging/domain/pixel_ops.dart';
 
 import 'fixtures.dart';
 

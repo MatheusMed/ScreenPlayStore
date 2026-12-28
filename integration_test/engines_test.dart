@@ -2,14 +2,14 @@ import 'package:drift/native.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:vitrine_shot/features/analysis/application/screen_analyzer.dart';
-import 'package:vitrine_shot/features/analysis/domain/screen_analysis.dart';
-import 'package:vitrine_shot/features/analysis/infrastructure/pp_ocr_engine.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/rust_image_core.dart';
-import 'package:vitrine_shot/features/projects/domain/project.dart';
-import 'package:vitrine_shot/features/projects/infrastructure/app_database.dart';
-import 'package:vitrine_shot/features/settings/infrastructure/secure_secret_store.dart';
-import 'package:vitrine_shot/features/specs/domain/text_policy.dart';
+import 'package:screen_play_store/features/analysis/application/screen_analyzer.dart';
+import 'package:screen_play_store/features/analysis/domain/screen_analysis.dart';
+import 'package:screen_play_store/features/analysis/infrastructure/pp_ocr_engine.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/rust_image_core.dart';
+import 'package:screen_play_store/features/projects/domain/project.dart';
+import 'package:screen_play_store/features/projects/infrastructure/app_database.dart';
+import 'package:screen_play_store/features/settings/infrastructure/secure_secret_store.dart';
+import 'package:screen_play_store/features/specs/domain/text_policy.dart';
 
 import '../test/helpers/rendered.dart';
 

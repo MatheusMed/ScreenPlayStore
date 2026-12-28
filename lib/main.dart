@@ -22,5 +22,5 @@ void main() {
       yield LicenseEntryWithLineBreaks([package], text);
     }
   });
-  runApp(const ProviderScope(child: VitrineShotApp()));
+  runApp(const ProviderScope(child: ScreenPlayStoreApp()));
 }

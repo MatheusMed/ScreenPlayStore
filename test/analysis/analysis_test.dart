@@ -2,15 +2,15 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vitrine_shot/core/geometry.dart';
-import 'package:vitrine_shot/features/analysis/application/screen_analyzer.dart';
-import 'package:vitrine_shot/features/analysis/domain/content_analysis.dart';
-import 'package:vitrine_shot/features/analysis/domain/ctc_decoder.dart';
-import 'package:vitrine_shot/features/analysis/domain/layout_analysis.dart';
-import 'package:vitrine_shot/features/analysis/domain/ocr_engine.dart';
-import 'package:vitrine_shot/features/analysis/domain/screen_analysis.dart';
-import 'package:vitrine_shot/features/imaging/domain/image_core.dart';
-import 'package:vitrine_shot/features/imaging/infrastructure/dart_image_core.dart';
+import 'package:screen_play_store/core/geometry.dart';
+import 'package:screen_play_store/features/analysis/application/screen_analyzer.dart';
+import 'package:screen_play_store/features/analysis/domain/content_analysis.dart';
+import 'package:screen_play_store/features/analysis/domain/ctc_decoder.dart';
+import 'package:screen_play_store/features/analysis/domain/layout_analysis.dart';
+import 'package:screen_play_store/features/analysis/domain/ocr_engine.dart';
+import 'package:screen_play_store/features/analysis/domain/screen_analysis.dart';
+import 'package:screen_play_store/features/imaging/domain/image_core.dart';
+import 'package:screen_play_store/features/imaging/infrastructure/dart_image_core.dart';
 
 import '../helpers/fixtures.dart';
 import '../helpers/screens.dart';

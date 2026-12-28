@@ -10,7 +10,7 @@ class AppLocalizationsPt extends AppLocalizations {
   AppLocalizationsPt([String locale = 'pt']) : super(locale);
 
   @override
-  String get appTitle => 'VitrineShot';
+  String get appTitle => 'ScreenPlayStore';
 
   @override
   String get homeEmptyTitle => 'Transforme prints em imagens da loja';

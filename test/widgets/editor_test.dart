@@ -3,9 +3,9 @@ import 'dart:math' as math;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:vitrine_shot/features/document/domain/shot_document.dart';
-import 'package:vitrine_shot/features/editor/presentation/editor_canvas.dart';
-import 'package:vitrine_shot/features/editor/presentation/editor_screen.dart';
+import 'package:screen_play_store/features/document/domain/shot_document.dart';
+import 'package:screen_play_store/features/editor/presentation/editor_canvas.dart';
+import 'package:screen_play_store/features/editor/presentation/editor_screen.dart';
 
 
 import '../helpers/flow.dart';

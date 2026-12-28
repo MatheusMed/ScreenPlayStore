@@ -6,14 +6,14 @@ import 'providers.dart';
 import 'router.dart';
 import 'theme.dart';
 
-class VitrineShotApp extends ConsumerStatefulWidget {
-  const VitrineShotApp({super.key});
+class ScreenPlayStoreApp extends ConsumerStatefulWidget {
+  const ScreenPlayStoreApp({super.key});
 
   @override
-  ConsumerState<VitrineShotApp> createState() => _VitrineShotAppState();
+  ConsumerState<ScreenPlayStoreApp> createState() => _ScreenPlayStoreAppState();
 }
 
-class _VitrineShotAppState extends ConsumerState<VitrineShotApp> {
+class _ScreenPlayStoreAppState extends ConsumerState<ScreenPlayStoreApp> {
   final _router = createRouter();
 
   @override

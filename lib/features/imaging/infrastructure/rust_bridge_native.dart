@@ -5,10 +5,10 @@ import 'dart:ffi';
 import 'dart:isolate';
 import 'dart:typed_data';
 
-@Native<Pointer<Uint8> Function(Size)>(symbol: 'vitrine_alloc')
+@Native<Pointer<Uint8> Function(Size)>(symbol: 'image_core_alloc')
 external Pointer<Uint8> _alloc(int len);
 
-@Native<Void Function(Pointer<Uint8>, Size)>(symbol: 'vitrine_free')
+@Native<Void Function(Pointer<Uint8>, Size)>(symbol: 'image_core_free')
 external void _free(Pointer<Uint8> ptr, int len);
 
 @Native<
@@ -20,7 +20,7 @@ external void _free(Pointer<Uint8> ptr, int len);
     Size,
     Pointer<Uint8>,
   )
->(symbol: 'vitrine_run')
+>(symbol: 'image_core_run')
 external Pointer<Uint8> _run(
   int op,
   Pointer<Uint8> params,
