@@ -1,0 +1,265 @@
+appTitle	VitrineShot	VitrineShot
+homeEmptyTitle	Transforme prints em imagens da loja	Turn screenshots into store images
+homeEmptyBody	Crie um projeto, envie os prints do seu app e receba as imagens no tamanho exato da Google Play.	Create a project, add your app screenshots and get images in the exact Google Play size.
+newProject	Novo projeto	New project
+projects	Projetos	Projects
+imagesCount(count:int)	{count, plural, =0{Nenhuma imagem} =1{1 imagem} other{{count} imagens}}	{count, plural, =0{No images} =1{1 image} other{{count} images}}
+webStorageNote	Os projetos ficam salvos somente neste navegador. Limpar os dados do site apaga tudo.	Projects are saved only in this browser. Clearing site data deletes everything.
+deleteProject	Excluir projeto	Delete project
+deleteProjectConfirm(name)	Excluir “{name}” e todas as suas imagens? Não é possível desfazer.	Delete “{name}” and all its images? This cannot be undone.
+delete	Excluir	Delete
+cancel	Cancelar	Cancel
+continueLabel	Continuar	Continue
+back	Voltar	Back
+retry	Tentar de novo	Try again
+close	Fechar	Close
+save	Salvar	Save
+settings	Configurações	Settings
+loadFailed	Não foi possível abrir os dados salvos.	Could not open saved data.
+projectMissing	Este projeto não existe mais.	This project no longer exists.
+goHome	Ir para o início	Go to home
+saveFailed	As últimas alterações não foram salvas. Verifique o espaço em disco.	Your latest changes were not saved. Check your disk space.
+appData	Dados do app	App details
+appDataHint	Só o nome é obrigatório. O resto melhora as frases e as cores.	Only the name is required. The rest improves taglines and colors.
+appName	Nome do app	App name
+appNameRequired	Informe o nome do app	Enter the app name
+shortDescription	Descrição curta	Short description
+category	Categoria	Category
+notInformed	Não informada	Not set
+phraseLanguage	Idioma das frases	Tagline language
+languageSystem	Automático	Automatic
+portuguese	Português	Portuguese
+english	Inglês	English
+brandColor	Cor da marca	Brand color
+brandColorNone	Usar as cores do print	Use screenshot colors
+hexColor	Código da cor	Color code
+invalidColor	Use o formato #RRGGBB	Use the #RRGGBB format
+catFinance	Finanças	Finance
+catHealth	Saúde e bem-estar	Health and wellness
+catEducation	Educação	Education
+catProductivity	Produtividade	Productivity
+catShopping	Compras	Shopping
+catFood	Comida e bebida	Food and drink
+catTravel	Viagem e transporte	Travel and transport
+catSocial	Social e comunicação	Social and communication
+catEntertainment	Entretenimento	Entertainment
+catBusiness	Negócios	Business
+catOther	Outra	Other
+images	Imagens	Images
+addImages	Adicionar imagens	Add images
+dropHere	Solte as imagens aqui	Drop images here
+imagesEmpty	Escolha os prints do seu app em PNG, JPEG ou WebP.	Choose your app screenshots in PNG, JPEG or WebP.
+imagesEmptyDrop	Arraste os prints para cá ou escolha os arquivos (PNG, JPEG ou WebP).	Drag screenshots here or choose files (PNG, JPEG or WebP).
+reorderHint	Arraste para mudar a ordem na loja.	Drag to change the store order.
+removeImage	Remover imagem	Remove image
+moveUp	Mover para cima	Move up
+moveDown	Mover para baixo	Move down
+rejectedUnsupported(name)	{name}: formato não reconhecido. Use PNG, JPEG ou WebP.	{name}: unrecognized format. Use PNG, JPEG or WebP.
+rejectedCorrupted(name)	{name}: arquivo corrompido ou incompleto.	{name}: corrupted or incomplete file.
+rejectedTooSmall(name)	{name}: pequena demais. O menor lado precisa ter pelo menos 320 px.	{name}: too small. The shorter side must be at least 320 px.
+dismiss	Dispensar	Dismiss
+destination	Destino e modo	Destination and mode
+storeFormat	Formato na loja	Store format
+fmtPhonePortrait	Celular, retrato	Phone, portrait
+fmtPhoneLandscape	Celular, paisagem	Phone, landscape
+fmtTablet7Portrait	Tablet 7", retrato	7" tablet, portrait
+fmtTablet7Landscape	Tablet 7", paisagem	7" tablet, landscape
+fmtTablet10Portrait	Tablet 10", retrato	10" tablet, portrait
+fmtTablet10Landscape	Tablet 10", paisagem	10" tablet, landscape
+fmtChromebook	Chromebook	Chromebook
+sizePx(w:int,h:int)	{w} × {h} px	{w} × {h} px
+largeScreenNote	A Google pede imagens sem texto extra neste formato. As imagens são criadas sem frase.	Google asks for no extra text in this format. Images are created without a tagline.
+mode	Modo	Mode
+modeAutomatic	Automático	Automatic
+modeAutomaticBody	O app escolhe layout, cores, destaque e frase. Você pode editar tudo depois.	The app picks layout, colors, highlight and tagline. You can edit everything later.
+modeManual	Manual	Manual
+modeManualBody	Começa com um modelo neutro e você monta cada imagem.	Starts from a neutral layout and you build each image.
+changeDiscards	Mudar o formato ou o modo descarta as imagens já geradas, inclusive as editadas.	Changing the format or mode discards generated images, including edited ones.
+generate	Gerar imagens	Generate images
+processing	Gerando imagens	Generating images
+stageWaiting	Na fila	Queued
+stageDecoding	Abrindo a imagem	Opening image
+stageReading	Lendo os textos	Reading text
+stageAnalyzing	Procurando a parte importante	Finding the key area
+stageComposing	Montando a imagem	Composing image
+stageDone	Pronta	Ready
+stageFailed	Não foi possível gerar	Could not generate
+progressOf(done:int,total:int)	{done} de {total} prontas	{done} of {total} ready
+seeResults	Ver resultados	See results
+processingCancelled	Geração cancelada. O que já ficou pronto foi mantido.	Generation cancelled. Finished images were kept.
+resume	Continuar geração	Resume generation
+review	Revisão	Review
+reviewSummary(ready:int,total:int)	{ready} de {total} sem avisos	{ready} of {total} without warnings
+statusReady	Pronta	Ready
+statusWarning(count:int)	{count, plural, =1{1 aviso} other{{count} avisos}}	{count, plural, =1{1 warning} other{{count} warnings}}
+statusError	Com erro	Error
+edit	Editar	Edit
+editImage(n:int)	Editar imagem {n}	Edit image {n}
+regenerate	Gerar outra versão	Generate another version
+regenerateAll	Gerar outra versão de todas	Regenerate all
+regenerateConfirm	Esta imagem foi editada. Gerar outra versão descarta suas edições.	This image was edited. Generating another version discards your edits.
+regenerateAllConfirm(count:int)	{count, plural, =1{1 imagem foi editada à mão.} other{{count} imagens foram editadas à mão.}} O que fazer com elas?	{count, plural, =1{1 image was edited by hand.} other{{count} images were edited by hand.}} What should happen to them?
+keepEdited	Manter as editadas	Keep edited ones
+replaceAll	Substituir todas	Replace all
+replace	Substituir	Replace
+export	Exportar	Export
+moreOptions	Mais opções	More options
+viewWarnings	Ver avisos	View warnings
+issueWrongDimensions(d)	Tamanho incorreto: {d}	Wrong size: {d}
+issueSideTooSmall(d)	Lado menor que o mínimo: {d}	Side below the minimum: {d}
+issueSideTooLarge(d)	Lado maior que o máximo: {d}	Side above the maximum: {d}
+issueRatioTooLong(d)	Lado maior passa de 2,3 vezes o menor: {d}	Longer side exceeds 2.3 times the shorter: {d}
+issueHasAlpha	A imagem tem transparência	The image has transparency
+issueUnsupportedFile	O arquivo não é PNG nem JPEG	The file is neither PNG nor JPEG
+issueFileTooLarge(d)	O arquivo tem {d} MB e o limite é 8 MB	The file has {d} MB and the limit is 8 MB
+issueTooManyImages(d)	A loja aceita no máximo {d} imagens por formato. Remova algumas.	The store accepts at most {d} images per format. Remove some.
+issueNoScreenshot	A imagem está sem nenhum print visível	The image has no visible screenshot
+issueTooFewImages(d)	Este formato pede pelo menos {d} imagens	This format needs at least {d} images
+issueBelowRecommendedCount(d)	Com {d} imagens ou mais, o app pode aparecer em destaques da loja	With {d} or more images, the app can be featured in the store
+issueTextTooLarge(d)	O texto ocupa {d}% da imagem; o recomendado é até 20%	Text covers {d}% of the image; 20% is the recommended limit
+issueTextOutside	Parte do texto está fora da imagem	Part of the text is outside the image
+issueLowContrast	O texto tem pouco contraste com o fundo	Text has low contrast with the background
+issueDiscouragedTerm(d)	A Google desaconselha o termo “{d}”	Google discourages the term “{d}”
+issueTextOnLargeScreen	Neste formato, a Google pede para não incluir texto extra	Google asks for no extra text in this format
+issuePhoneShotOnLargeScreen	O print parece ser de celular e não representa o app em tela grande	The screenshot looks like a phone one and does not show the app on a large screen
+issueUpscaled(d)	O print foi ampliado {d} vezes e pode ficar borrado	The screenshot was enlarged {d} times and may look blurry
+issueBusyStatusBar	A barra de status mostra notificações ou operadora. Use a barra limpa.	The status bar shows notifications or a carrier. Use the clean bar.
+issuePersonalData	Pode haver dados pessoais visíveis. Considere desfocar.	Personal data may be visible. Consider blurring it.
+issueAnalysisDegraded	A leitura de textos falhou; a frase é genérica	Text reading failed; the tagline is generic
+exportTitle	Exportação	Export
+exportValidating	Gerando e conferindo cada arquivo	Generating and checking each file
+exportAllValid	Todos os arquivos foram abertos e conferidos	All files were reopened and checked
+exportSomeFailed	Algumas imagens falharam. As outras estão prontas.	Some images failed. The others are ready.
+exportWaiting	Na fila	Queued
+exportWorking	Gerando	Generating
+exportUnexpected	Falha inesperada ao gerar esta imagem	Unexpected failure generating this image
+exportAsJpeg	Exportar em JPEG	Export as JPEG
+fileSize(mb)	{mb} MB	{mb} MB
+deliverFolder	Salvar em uma pasta	Save to a folder
+deliverZip	Baixar ZIP	Download ZIP
+deliverZipDesktop	Salvar ZIP	Save ZIP
+deliverEach	Baixar cada imagem	Download each image
+deliverGallery	Salvar na galeria	Save to gallery
+deliverShare	Compartilhar	Share
+delivered	Arquivos entregues	Files delivered
+deliverFailed	Não foi possível gravar. Verifique a permissão e o espaço e tente de novo.	Could not write the files. Check permission and free space, then try again.
+appLanguage	Idioma do app	App language
+cloudTitle	Frases por IA em nuvem	Cloud AI taglines
+cloudBody	Opcional e desligado por padrão. Quando ligado, uma versão reduzida de cada print é enviada para gerar as frases.	Optional and off by default. When on, a reduced version of each screenshot is sent to generate taglines.
+cloudConsentTitle	Enviar os prints para a nuvem?	Send screenshots to the cloud?
+cloudConsentBody	Uma versão reduzida de cada print, o nome e a descrição do app serão enviados à API da Anthropic. Os prints vão sem desfoque: não use telas com dados reais de pessoas. Você paga pelo uso da sua chave e pode desligar quando quiser.	A reduced version of each screenshot plus the app name and description will be sent to the Anthropic API. Screenshots are sent unblurred: do not use screens with real personal data. Usage is billed to your key and you can turn this off at any time.
+cloudAccept	Concordo e quero ligar	I agree, turn it on
+apiKey	Chave da API	API key
+apiKeyHelp	Fica no armazenamento seguro deste aparelho.	Kept in this device's secure storage.
+apiKeySaved	Chave salva	Key saved
+apiKeyRemove	Remover chave	Remove key
+backendUrl	Endereço do seu backend	Your backend address
+backendHelp	Na web, a chave fica no seu servidor. Veja o README.	On the web, the key stays on your server. See the README.
+licenses	Licenças	Licenses
+specsChecked(date)	Regras da Google Play conferidas em {date}	Google Play rules checked on {date}
+discardTitle	Descartar as alterações?	Discard changes?
+discardBody	As edições desta imagem ainda não foram salvas.	Edits to this image have not been saved.
+discard	Descartar	Discard
+keepEditing	Continuar editando	Keep editing
+undo	Desfazer	Undo
+redo	Refazer	Redo
+compare	Segure para ver a versão gerada	Hold to see the generated version
+restoreAuto	Restaurar a versão gerada	Restore generated version
+applyStyleAll	Aplicar o estilo a todas	Apply style to all
+styleApplied	Estilo aplicado a todas as imagens	Style applied to all images
+zoomIn	Aproximar	Zoom in
+zoomOut	Afastar	Zoom out
+zoomFit	Ajustar à tela	Fit to screen
+layers	Camadas	Layers
+add	Adicionar	Add
+layerScreenshot	Print	Screenshot
+layerText	Texto	Text
+layerHighlight	Destaque	Highlight
+layerShape	Elemento	Element
+layerBlur	Desfoque	Blur
+background	Fundo	Background
+bringForward	Trazer para a frente	Bring forward
+sendBackward	Enviar para trás	Send backward
+lock	Bloquear	Lock
+unlock	Desbloquear	Unlock
+show	Mostrar	Show
+hide	Ocultar	Hide
+duplicate	Duplicar	Duplicate
+newText	Texto da imagem	Image text
+textContent	Texto	Text
+suggestions	Frases sugeridas	Suggested taglines
+font	Fonte	Font
+size	Tamanho	Size
+weight	Peso	Weight
+color	Cor	Color
+alignment	Alinhamento	Alignment
+alignLeft	À esquerda	Left
+alignCenter	Ao centro	Center
+alignRight	À direita	Right
+letterSpacing	Espaço entre letras	Letter spacing
+lineHeight	Altura da linha	Line height
+shadow	Sombra	Shadow
+emphasisWord	Palavra em destaque	Emphasized word
+none	Nenhuma	None
+emphasisColor	Cor do destaque	Emphasis color
+position	Posição	Position
+posX	Horizontal (%)	Horizontal (%)
+posY	Vertical (%)	Vertical (%)
+widthPct	Largura (%)	Width (%)
+heightPct	Altura (%)	Height (%)
+rotation	Inclinação (°)	Tilt (°)
+centerH	Centralizar na horizontal	Center horizontally
+centerV	Centralizar na vertical	Center vertically
+replaceImage	Trocar imagem	Replace image
+frame	Moldura	Frame
+frameNone	Sem moldura	No frame
+framePhone	Celular	Phone
+frameTablet	Tablet	Tablet
+frameLaptop	Notebook	Laptop
+frameColor	Cor da moldura	Frame color
+corners	Cantos	Corners
+crop	Recorte	Crop
+cropLeft	Esquerda	Left
+cropTop	Topo	Top
+cropRight	Direita	Right
+cropBottom	Base	Bottom
+cropReset	Desfazer recorte	Reset crop
+cleanBar	Barra de status limpa	Clean status bar
+blurSensitive	Desfocar dados pessoais	Blur personal data
+effect	Efeito	Effect
+effectZoom	Ampliar	Zoom
+effectOutline	Contorno	Outline
+effectShadow	Sombra	Shadow
+effectGlow	Brilho	Glow
+effectDim	Escurecer o resto	Dim the rest
+intensity	Intensidade	Intensity
+bgSolid	Cor	Color
+bgGradient	Gradiente	Gradient
+bgPattern	Padrão	Pattern
+bgImage	Imagem	Image
+colorN(n:int)	Cor {n}	Color {n}
+angle	Ângulo	Angle
+patternDots	Pontos	Dots
+patternGrid	Grade	Grid
+patternDiagonal	Diagonais	Diagonals
+patternCircles	Círculos	Circles
+patternWaves	Ondas	Waves
+patternColor	Cor do padrão	Pattern color
+patternScale	Tamanho do padrão	Pattern size
+chooseImage	Escolher imagem	Choose image
+blurAmount	Desfoque	Blur
+darken	Escurecer	Darken
+shapeRectangle	Retângulo	Rectangle
+shapeEllipse	Círculo	Ellipse
+shapeLine	Linha	Line
+shapeArrow	Seta	Arrow
+shapeBadge	Selo	Badge
+badgeLabel	Texto do selo	Badge text
+badgeDefault	Destaque	Highlight
+labelColor	Cor do texto	Text color
+filled	Preenchido	Filled
+stroke	Espessura	Thickness
+noSelection	Toque em uma parte da imagem para editar.	Tap part of the image to edit it.
+imageLoadFailed	Não foi possível abrir a imagem original.	Could not open the original image.
+opacity	Opacidade	Opacity
+canvasLabel(n:int)	Imagem {n} em edição	Image {n} being edited

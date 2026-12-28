@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: 3.50.4
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: cargo test --release
+        working-directory: rust
+      - run: cargo clippy --release -- -D warnings
+        working-directory: rust
+      - run: flutter test --coverage
+      - run: dart run tool/coverage.dart 85
+
+  build:
+    needs: test
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: web, os: ubuntu-latest, command: flutter build web --wasm, path: build/web }
+          - { name: android, os: ubuntu-latest, command: flutter build apk, path: build/app/outputs/flutter-apk/app-release.apk }
+          - { name: linux, os: ubuntu-latest, command: flutter build linux, path: build/linux/x64/release/bundle }
+          - { name: windows, os: windows-latest, command: flutter build windows, path: build/windows/x64/runner/Release }
+          - { name: macos, os: macos-latest, command: flutter build macos, path: build/macos/Build/Products/Release }
+          - { name: ios, os: macos-latest, command: flutter build ios --no-codesign, path: build/ios/iphoneos }
+    name: build ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
+      - if: matrix.name == 'android'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - if: matrix.name == 'linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang cmake ninja-build pkg-config \
+            libgtk-3-dev liblzma-dev libsecret-1-dev
+      - run: flutter pub get
+      - run: ${{ matrix.command }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vitrineshot-${{ matrix.name }}
+          path: ${{ matrix.path }}

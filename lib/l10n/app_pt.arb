@@ -1,0 +1,459 @@
+{
+  "@@locale": "pt",
+  "appTitle": "VitrineShot",
+  "homeEmptyTitle": "Transforme prints em imagens da loja",
+  "homeEmptyBody": "Crie um projeto, envie os prints do seu app e receba as imagens no tamanho exato da Google Play.",
+  "newProject": "Novo projeto",
+  "projects": "Projetos",
+  "imagesCount": "{count, plural, =0{Nenhuma imagem} =1{1 imagem} other{{count} imagens}}",
+  "@imagesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "webStorageNote": "Os projetos ficam salvos somente neste navegador. Limpar os dados do site apaga tudo.",
+  "deleteProject": "Excluir projeto",
+  "deleteProjectConfirm": "Excluir “{name}” e todas as suas imagens? Não é possível desfazer.",
+  "@deleteProjectConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "delete": "Excluir",
+  "cancel": "Cancelar",
+  "continueLabel": "Continuar",
+  "back": "Voltar",
+  "retry": "Tentar de novo",
+  "close": "Fechar",
+  "save": "Salvar",
+  "settings": "Configurações",
+  "loadFailed": "Não foi possível abrir os dados salvos.",
+  "projectMissing": "Este projeto não existe mais.",
+  "goHome": "Ir para o início",
+  "saveFailed": "As últimas alterações não foram salvas. Verifique o espaço em disco.",
+  "appData": "Dados do app",
+  "appDataHint": "Só o nome é obrigatório. O resto melhora as frases e as cores.",
+  "appName": "Nome do app",
+  "appNameRequired": "Informe o nome do app",
+  "shortDescription": "Descrição curta",
+  "category": "Categoria",
+  "notInformed": "Não informada",
+  "phraseLanguage": "Idioma das frases",
+  "languageSystem": "Automático",
+  "portuguese": "Português",
+  "english": "Inglês",
+  "brandColor": "Cor da marca",
+  "brandColorNone": "Usar as cores do print",
+  "hexColor": "Código da cor",
+  "invalidColor": "Use o formato #RRGGBB",
+  "catFinance": "Finanças",
+  "catHealth": "Saúde e bem-estar",
+  "catEducation": "Educação",
+  "catProductivity": "Produtividade",
+  "catShopping": "Compras",
+  "catFood": "Comida e bebida",
+  "catTravel": "Viagem e transporte",
+  "catSocial": "Social e comunicação",
+  "catEntertainment": "Entretenimento",
+  "catBusiness": "Negócios",
+  "catOther": "Outra",
+  "images": "Imagens",
+  "addImages": "Adicionar imagens",
+  "dropHere": "Solte as imagens aqui",
+  "imagesEmpty": "Escolha os prints do seu app em PNG, JPEG ou WebP.",
+  "imagesEmptyDrop": "Arraste os prints para cá ou escolha os arquivos (PNG, JPEG ou WebP).",
+  "reorderHint": "Arraste para mudar a ordem na loja.",
+  "removeImage": "Remover imagem",
+  "moveUp": "Mover para cima",
+  "moveDown": "Mover para baixo",
+  "rejectedUnsupported": "{name}: formato não reconhecido. Use PNG, JPEG ou WebP.",
+  "@rejectedUnsupported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rejectedCorrupted": "{name}: arquivo corrompido ou incompleto.",
+  "@rejectedCorrupted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rejectedTooSmall": "{name}: pequena demais. O menor lado precisa ter pelo menos 320 px.",
+  "@rejectedTooSmall": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "dismiss": "Dispensar",
+  "destination": "Destino e modo",
+  "storeFormat": "Formato na loja",
+  "fmtPhonePortrait": "Celular, retrato",
+  "fmtPhoneLandscape": "Celular, paisagem",
+  "fmtTablet7Portrait": "Tablet 7\", retrato",
+  "fmtTablet7Landscape": "Tablet 7\", paisagem",
+  "fmtTablet10Portrait": "Tablet 10\", retrato",
+  "fmtTablet10Landscape": "Tablet 10\", paisagem",
+  "fmtChromebook": "Chromebook",
+  "sizePx": "{w} × {h} px",
+  "@sizePx": {
+    "placeholders": {
+      "w": {
+        "type": "int"
+      },
+      "h": {
+        "type": "int"
+      }
+    }
+  },
+  "largeScreenNote": "A Google pede imagens sem texto extra neste formato. As imagens são criadas sem frase.",
+  "mode": "Modo",
+  "modeAutomatic": "Automático",
+  "modeAutomaticBody": "O app escolhe layout, cores, destaque e frase. Você pode editar tudo depois.",
+  "modeManual": "Manual",
+  "modeManualBody": "Começa com um modelo neutro e você monta cada imagem.",
+  "changeDiscards": "Mudar o formato ou o modo descarta as imagens já geradas, inclusive as editadas.",
+  "generate": "Gerar imagens",
+  "processing": "Gerando imagens",
+  "stageWaiting": "Na fila",
+  "stageDecoding": "Abrindo a imagem",
+  "stageReading": "Lendo os textos",
+  "stageAnalyzing": "Procurando a parte importante",
+  "stageComposing": "Montando a imagem",
+  "stageDone": "Pronta",
+  "stageFailed": "Não foi possível gerar",
+  "progressOf": "{done} de {total} prontas",
+  "@progressOf": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "seeResults": "Ver resultados",
+  "processingCancelled": "Geração cancelada. O que já ficou pronto foi mantido.",
+  "resume": "Continuar geração",
+  "review": "Revisão",
+  "reviewSummary": "{ready} de {total} sem avisos",
+  "@reviewSummary": {
+    "placeholders": {
+      "ready": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "statusReady": "Pronta",
+  "statusWarning": "{count, plural, =1{1 aviso} other{{count} avisos}}",
+  "@statusWarning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statusError": "Com erro",
+  "edit": "Editar",
+  "editImage": "Editar imagem {n}",
+  "@editImage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regenerate": "Gerar outra versão",
+  "regenerateAll": "Gerar outra versão de todas",
+  "regenerateConfirm": "Esta imagem foi editada. Gerar outra versão descarta suas edições.",
+  "regenerateAllConfirm": "{count, plural, =1{1 imagem foi editada à mão.} other{{count} imagens foram editadas à mão.}} O que fazer com elas?",
+  "@regenerateAllConfirm": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "keepEdited": "Manter as editadas",
+  "replaceAll": "Substituir todas",
+  "replace": "Substituir",
+  "export": "Exportar",
+  "moreOptions": "Mais opções",
+  "viewWarnings": "Ver avisos",
+  "issueWrongDimensions": "Tamanho incorreto: {d}",
+  "@issueWrongDimensions": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueSideTooSmall": "Lado menor que o mínimo: {d}",
+  "@issueSideTooSmall": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueSideTooLarge": "Lado maior que o máximo: {d}",
+  "@issueSideTooLarge": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueRatioTooLong": "Lado maior passa de 2,3 vezes o menor: {d}",
+  "@issueRatioTooLong": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueHasAlpha": "A imagem tem transparência",
+  "issueUnsupportedFile": "O arquivo não é PNG nem JPEG",
+  "issueFileTooLarge": "O arquivo tem {d} MB e o limite é 8 MB",
+  "@issueFileTooLarge": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueTooManyImages": "A loja aceita no máximo {d} imagens por formato. Remova algumas.",
+  "@issueTooManyImages": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueNoScreenshot": "A imagem está sem nenhum print visível",
+  "issueTooFewImages": "Este formato pede pelo menos {d} imagens",
+  "@issueTooFewImages": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueBelowRecommendedCount": "Com {d} imagens ou mais, o app pode aparecer em destaques da loja",
+  "@issueBelowRecommendedCount": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueTextTooLarge": "O texto ocupa {d}% da imagem; o recomendado é até 20%",
+  "@issueTextTooLarge": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueTextOutside": "Parte do texto está fora da imagem",
+  "issueLowContrast": "O texto tem pouco contraste com o fundo",
+  "issueDiscouragedTerm": "A Google desaconselha o termo “{d}”",
+  "@issueDiscouragedTerm": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueTextOnLargeScreen": "Neste formato, a Google pede para não incluir texto extra",
+  "issuePhoneShotOnLargeScreen": "O print parece ser de celular e não representa o app em tela grande",
+  "issueUpscaled": "O print foi ampliado {d} vezes e pode ficar borrado",
+  "@issueUpscaled": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "issueBusyStatusBar": "A barra de status mostra notificações ou operadora. Use a barra limpa.",
+  "issuePersonalData": "Pode haver dados pessoais visíveis. Considere desfocar.",
+  "issueAnalysisDegraded": "A leitura de textos falhou; a frase é genérica",
+  "exportTitle": "Exportação",
+  "exportValidating": "Gerando e conferindo cada arquivo",
+  "exportAllValid": "Todos os arquivos foram abertos e conferidos",
+  "exportSomeFailed": "Algumas imagens falharam. As outras estão prontas.",
+  "exportWaiting": "Na fila",
+  "exportWorking": "Gerando",
+  "exportUnexpected": "Falha inesperada ao gerar esta imagem",
+  "exportAsJpeg": "Exportar em JPEG",
+  "fileSize": "{mb} MB",
+  "@fileSize": {
+    "placeholders": {
+      "mb": {
+        "type": "String"
+      }
+    }
+  },
+  "deliverFolder": "Salvar em uma pasta",
+  "deliverZip": "Baixar ZIP",
+  "deliverZipDesktop": "Salvar ZIP",
+  "deliverEach": "Baixar cada imagem",
+  "deliverGallery": "Salvar na galeria",
+  "deliverShare": "Compartilhar",
+  "delivered": "Arquivos entregues",
+  "deliverFailed": "Não foi possível gravar. Verifique a permissão e o espaço e tente de novo.",
+  "appLanguage": "Idioma do app",
+  "cloudTitle": "Frases por IA em nuvem",
+  "cloudBody": "Opcional e desligado por padrão. Quando ligado, uma versão reduzida de cada print é enviada para gerar as frases.",
+  "cloudConsentTitle": "Enviar os prints para a nuvem?",
+  "cloudConsentBody": "Uma versão reduzida de cada print, o nome e a descrição do app serão enviados à API da Anthropic. Os prints vão sem desfoque: não use telas com dados reais de pessoas. Você paga pelo uso da sua chave e pode desligar quando quiser.",
+  "cloudAccept": "Concordo e quero ligar",
+  "apiKey": "Chave da API",
+  "apiKeyHelp": "Fica no armazenamento seguro deste aparelho.",
+  "apiKeySaved": "Chave salva",
+  "apiKeyRemove": "Remover chave",
+  "backendUrl": "Endereço do seu backend",
+  "backendHelp": "Na web, a chave fica no seu servidor. Veja o README.",
+  "licenses": "Licenças",
+  "specsChecked": "Regras da Google Play conferidas em {date}",
+  "@specsChecked": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "discardTitle": "Descartar as alterações?",
+  "discardBody": "As edições desta imagem ainda não foram salvas.",
+  "discard": "Descartar",
+  "keepEditing": "Continuar editando",
+  "undo": "Desfazer",
+  "redo": "Refazer",
+  "compare": "Segure para ver a versão gerada",
+  "restoreAuto": "Restaurar a versão gerada",
+  "applyStyleAll": "Aplicar o estilo a todas",
+  "styleApplied": "Estilo aplicado a todas as imagens",
+  "zoomIn": "Aproximar",
+  "zoomOut": "Afastar",
+  "zoomFit": "Ajustar à tela",
+  "layers": "Camadas",
+  "add": "Adicionar",
+  "layerScreenshot": "Print",
+  "layerText": "Texto",
+  "layerHighlight": "Destaque",
+  "layerShape": "Elemento",
+  "layerBlur": "Desfoque",
+  "background": "Fundo",
+  "bringForward": "Trazer para a frente",
+  "sendBackward": "Enviar para trás",
+  "lock": "Bloquear",
+  "unlock": "Desbloquear",
+  "show": "Mostrar",
+  "hide": "Ocultar",
+  "duplicate": "Duplicar",
+  "newText": "Texto da imagem",
+  "textContent": "Texto",
+  "suggestions": "Frases sugeridas",
+  "font": "Fonte",
+  "size": "Tamanho",
+  "weight": "Peso",
+  "color": "Cor",
+  "alignment": "Alinhamento",
+  "alignLeft": "À esquerda",
+  "alignCenter": "Ao centro",
+  "alignRight": "À direita",
+  "letterSpacing": "Espaço entre letras",
+  "lineHeight": "Altura da linha",
+  "shadow": "Sombra",
+  "emphasisWord": "Palavra em destaque",
+  "none": "Nenhuma",
+  "emphasisColor": "Cor do destaque",
+  "position": "Posição",
+  "posX": "Horizontal (%)",
+  "posY": "Vertical (%)",
+  "widthPct": "Largura (%)",
+  "heightPct": "Altura (%)",
+  "rotation": "Inclinação (°)",
+  "centerH": "Centralizar na horizontal",
+  "centerV": "Centralizar na vertical",
+  "replaceImage": "Trocar imagem",
+  "frame": "Moldura",
+  "frameNone": "Sem moldura",
+  "framePhone": "Celular",
+  "frameTablet": "Tablet",
+  "frameLaptop": "Notebook",
+  "frameColor": "Cor da moldura",
+  "corners": "Cantos",
+  "crop": "Recorte",
+  "cropLeft": "Esquerda",
+  "cropTop": "Topo",
+  "cropRight": "Direita",
+  "cropBottom": "Base",
+  "cropReset": "Desfazer recorte",
+  "cleanBar": "Barra de status limpa",
+  "blurSensitive": "Desfocar dados pessoais",
+  "effect": "Efeito",
+  "effectZoom": "Ampliar",
+  "effectOutline": "Contorno",
+  "effectShadow": "Sombra",
+  "effectGlow": "Brilho",
+  "effectDim": "Escurecer o resto",
+  "intensity": "Intensidade",
+  "bgSolid": "Cor",
+  "bgGradient": "Gradiente",
+  "bgPattern": "Padrão",
+  "bgImage": "Imagem",
+  "colorN": "Cor {n}",
+  "@colorN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "angle": "Ângulo",
+  "patternDots": "Pontos",
+  "patternGrid": "Grade",
+  "patternDiagonal": "Diagonais",
+  "patternCircles": "Círculos",
+  "patternWaves": "Ondas",
+  "patternColor": "Cor do padrão",
+  "patternScale": "Tamanho do padrão",
+  "chooseImage": "Escolher imagem",
+  "blurAmount": "Desfoque",
+  "darken": "Escurecer",
+  "shapeRectangle": "Retângulo",
+  "shapeEllipse": "Círculo",
+  "shapeLine": "Linha",
+  "shapeArrow": "Seta",
+  "shapeBadge": "Selo",
+  "badgeLabel": "Texto do selo",
+  "badgeDefault": "Destaque",
+  "labelColor": "Cor do texto",
+  "filled": "Preenchido",
+  "stroke": "Espessura",
+  "noSelection": "Toque em uma parte da imagem para editar.",
+  "imageLoadFailed": "Não foi possível abrir a imagem original.",
+  "opacity": "Opacidade",
+  "canvasLabel": "Imagem {n} em edição",
+  "@canvasLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
+}

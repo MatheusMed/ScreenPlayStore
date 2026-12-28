@@ -1,0 +1,22 @@
+# Cada gerador só visita os arquivos que o usam, para o build ser rápido.
+targets:
+  $default:
+    builders:
+      freezed:
+        generate_for: &models
+          - lib/core/geometry.dart
+          - lib/features/**/domain/shot_document.dart
+          - lib/features/**/domain/screen_analysis.dart
+          - lib/features/**/domain/project.dart
+      json_serializable:
+        generate_for: *models
+        options:
+          explicit_to_json: true
+      drift_dev:
+        generate_for: &db
+          - lib/features/projects/infrastructure/app_database.dart
+      source_gen:combining_builder:
+        generate_for:
+          - lib/core/geometry.dart
+          - lib/features/**/domain/*.dart
+          - lib/features/projects/infrastructure/app_database.dart

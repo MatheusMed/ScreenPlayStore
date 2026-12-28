@@ -1,0 +1,92 @@
+{
+  "device": "windows \"Windows 10 Pro\" 10.0 (Build 26300)",
+  "processors": 16,
+  "mode": "profile",
+  "lote_de_8_total_ms": 3272,
+  "lote_de_8": {
+    "frames": 453,
+    "mean_ms": 2.12,
+    "p90_ms": 4.69,
+    "p99_ms": 10.51,
+    "worst_ms": 15.22,
+    "over_16_6": 0
+  },
+  "rolar_grade": {
+    "frames": 473,
+    "mean_ms": 1.44,
+    "p90_ms": 2.45,
+    "p99_ms": 2.8,
+    "worst_ms": 2.99,
+    "over_16_6": 0
+  },
+  "abrir_editor": {
+    "frames": 49,
+    "mean_ms": 1.3,
+    "p90_ms": 1.34,
+    "p99_ms": 12.48,
+    "worst_ms": 12.48,
+    "over_16_6": 0
+  },
+  "arrastar": {
+    "frames": 169,
+    "mean_ms": 3.17,
+    "p90_ms": 3.32,
+    "p99_ms": 7.1,
+    "worst_ms": 7.26,
+    "over_16_6": 0
+  },
+  "inclinar": {
+    "frames": 456,
+    "mean_ms": 3.76,
+    "p90_ms": 6.41,
+    "p99_ms": 7.06,
+    "worst_ms": 9.16,
+    "over_16_6": 0
+  },
+  "zoom": {
+    "frames": 466,
+    "mean_ms": 3.24,
+    "p90_ms": 5.39,
+    "p99_ms": 6.18,
+    "worst_ms": 6.65,
+    "over_16_6": 0
+  },
+  "image_core_ms": {
+    "resize": {
+      "dart": 8.85,
+      "rust": 7.12
+    },
+    "palette": {
+      "dart": 1.78,
+      "rust": 0.82
+    },
+    "edges": {
+      "dart": 2.87,
+      "rust": 2.07
+    },
+    "components": {
+      "dart": 0.83,
+      "rust": 0.41
+    },
+    "textBoxes": {
+      "dart": 13.44,
+      "rust": 4.79
+    },
+    "tensor": {
+      "dart": 21.4,
+      "rust": 18.07
+    },
+    "png": {
+      "dart_bytes": 931852,
+      "dart": 139.83,
+      "rust_bytes": 932440,
+      "rust": 47.55
+    },
+    "jpeg": {
+      "dart_bytes": 267447,
+      "dart": 87.73,
+      "rust_bytes": 272727,
+      "rust": 36.19
+    }
+  }
+}
