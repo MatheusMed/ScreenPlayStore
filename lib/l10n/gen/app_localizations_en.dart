@@ -679,7 +679,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get color => 'Color';
 
   @override
-  String get alignment => 'Alignment';
+  String get alignment => 'Line alignment';
 
   @override
   String get alignLeft => 'Left';
@@ -894,4 +894,22 @@ class AppLocalizationsEn extends AppLocalizations {
   String canvasLabel(int n) {
     return 'Image $n being edited';
   }
+
+  @override
+  String get sizeDown => 'Make smaller';
+
+  @override
+  String get sizeUp => 'Make larger';
+
+  @override
+  String get placeLeft => 'Align left';
+
+  @override
+  String get placeCenter => 'Align center';
+
+  @override
+  String get placeRight => 'Align right';
+
+  @override
+  String get quickHint => 'Tap a text or image to adjust it';
 }

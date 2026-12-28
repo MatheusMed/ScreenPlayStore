@@ -1,137 +1,115 @@
-# VitrineShot
+# 📱 VitrineShot
 
-Transforma prints crus de um aplicativo em imagens prontas para a ficha da
-Google Play. Uma única base Flutter para Web, Windows, macOS, Linux, Android e
-iOS. Toda a análise (OCR, cores, região principal e frases) roda no aparelho, sem
-internet.
+[![CI](https://github.com/MatheusMed/ScreenPlayStore/actions/workflows/ci.yml/badge.svg)](https://github.com/MatheusMed/ScreenPlayStore/actions/workflows/ci.yml)
 
-## Requisitos
+**Transforme prints do seu app em imagens prontas para a Google Play.**
 
-- Flutter 3.50.4 ou mais novo (Dart 3.14).
-- Rust, pelo [rustup](https://rustup.rs). É opcional: sem ele, o app compila e
-  usa o núcleo de imagem em Dart.
-- O kit de cada plataforma, como indica `flutter doctor`.
-- Linux: `clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev libsecret-1-dev`.
-- Windows: Visual Studio com "Desenvolvimento para desktop com C++". O componente
-  ATL não é necessário.
+Você envia as capturas de tela. O VitrineShot encontra a parte importante de cada
+uma, escreve uma frase, monta o visual e exporta no tamanho exato que a loja pede.
+Tudo pode ser editado antes de exportar.
 
-O primeiro build de Windows e Linux baixa o ONNX Runtime.
+🔒 **Funciona offline.** Seus prints não saem do aparelho, a menos que você ligue a
+IA em nuvem, que é opcional.
 
-## Executar
+## Como funciona
+
+```mermaid
+flowchart LR
+    A[Envie os prints] --> B[Escolha o formato]
+    B --> C[O app monta as imagens]
+    C --> D[Revise e edite]
+    D --> E[Exporte]
+```
+
+1. **Crie um projeto** com o nome do app. Descrição, categoria e cor da marca são
+   opcionais e melhoram o resultado.
+2. **Adicione os prints** em PNG, JPEG ou WebP e coloque na ordem da loja.
+3. **Escolha o formato e o modo.** No automático, o app decide tudo. No manual, você
+   parte de um modelo simples.
+4. **Revise.** Toque em uma imagem para editar só ela; as outras não mudam.
+5. **Exporte** os arquivos, prontos para enviar ao Play Console.
+
+## O que ele faz
+
+- 🔍 **Lê a tela** com OCR em português e destaca a região principal.
+- ✍️ **Sugere 3 frases** curtas por imagem, em português ou inglês.
+- 🎨 **Combina as cores** do print com a cor da sua marca, com contraste legível.
+- 🖼️ **Varia entre 10 modelos**: aparelho inclinado, dois aparelhos, zoom no detalhe,
+  panorama contínuo, escuro com brilho e outros.
+- 🛠️ **Tem editor completo**: textos, fontes, molduras, fundos, setas, selos,
+  alinhamento e desfazer.
+- 🙈 **Protege dados pessoais**: encontra e-mail, telefone e CPF e sugere desfocar.
+- ✅ **Confere as regras da loja** e avisa antes de exportar.
+
+## Formatos
+
+| Formato | Tamanho em pixels |
+|---|---|
+| Celular | 1080 × 1920 ou 1920 × 1080 |
+| Tablet de 7" | 1080 × 1920 ou 1920 × 1080 |
+| Tablet de 10" | 1440 × 2560 ou 2560 × 1440 |
+| Chromebook | 1920 × 1080 |
+
+Os arquivos saem em PNG sem transparência ou JPEG, com até 8 MB. As regras foram
+conferidas na [página oficial](https://support.google.com/googleplay/android-developer/answer/9866151)
+em 28/12/2026.
+
+## Experimente
+
+Ainda não há versão pronta para baixar. Para rodar, instale o
+[Flutter](https://docs.flutter.dev/get-started/install) 3.50.4 ou mais novo:
 
 ```sh
+git clone https://github.com/MatheusMed/ScreenPlayStore.git
+cd ScreenPlayStore
 flutter pub get
-flutter run -d windows      # ou macos, linux, chrome, <id do aparelho>
+flutter run -d chrome     # ou windows, macos, linux, <id do celular>
 ```
 
-## Compilar
+O [Rust](https://rustup.rs) é opcional e deixa a exportação mais rápida fora do
+navegador.
 
-| Plataforma | Comando | Observação |
-|---|---|---|
-| Web | `flutter build web --wasm` | inclui a versão JavaScript para navegadores sem suporte |
-| Windows | `flutter build windows` | |
-| Linux | `flutter build linux` | |
-| macOS | `flutter build macos` | macOS 14 ou mais novo |
-| Android | `flutter build appbundle` ou `flutter build apk` | veja a assinatura abaixo |
-| iOS | `flutter build ios` | iOS 16 ou mais novo; exige Mac |
+## Plataformas
 
-**Assinatura do Android**: crie `android/key.properties` com `storeFile`,
-`storePassword`, `keyAlias` e `keyPassword`. Sem esse arquivo, o app é assinado
-com a chave de debug, que serve para testar, mas a Play Store recusa.
+| Plataforma | Situação |
+|---|---|
+| Windows | ✅ compilado e testado |
+| Web | ✅ compilado e testado no Chrome |
+| Android | 🟡 compila; falta testar em aparelho |
+| Linux, macOS e iOS | ⚪ configurados; ainda não compilados |
 
-**Núcleo Rust na web**: o WebAssembly compilado fica em `web/vitrine_core/`.
-Depois de alterar `rust/`, gere de novo com `sh tool/build_wasm.sh`.
+## Perguntas comuns
 
-## Cabeçalhos da web
+**Ele envia as imagens para a Google Play?**
+Não. Ele gera os arquivos, e você os envia pelo Play Console.
 
-Sirva `build/web` com:
+**Onde ficam meus projetos?**
+No próprio aparelho. Na web, ficam naquele navegador: limpar os dados do site apaga
+os projetos.
 
-```
-Cross-Origin-Opener-Policy: same-origin
-Cross-Origin-Embedder-Policy: credentialless
-```
+**O que muda se eu ligar a IA em nuvem?**
+As frases passam a ser escritas pelo Claude, da Anthropic. O app pede consentimento e
+envia uma versão reduzida de cada print e os dados do app. No aparelho, você usa a sua
+própria chave; na web, é preciso um servidor seu
+([como configurar](docs/DESENVOLVIMENTO.md#frases-por-ia-em-nuvem-opcional)).
 
-Eles liberam várias threads para o Flutter e para o OCR. O app também funciona
-sem eles, só que mais devagar. Para testar localmente:
+## Para quem desenvolve
 
-```sh
-flutter build web --wasm
-dart run tool/serve_web.dart                  # http://localhost:8080
-dart run tool/serve_web.dart --no-isolation   # sem os cabeçalhos
-```
+Feito em Flutter, com um núcleo de imagem em Rust e OCR pelo ONNX Runtime.
 
-Na web, os projetos ficam guardados naquele navegador. Limpar os dados do site
-apaga os projetos.
+- [Guia de desenvolvimento](docs/DESENVOLVIMENTO.md): compilar, testar e entender as
+  pastas.
+- [Decisões técnicas](docs/DECISOES.md): escolhas, desempenho medido e limites
+  conhecidos.
 
-## Frases por IA em nuvem (opcional)
+Achou um problema ou tem uma ideia? Abra uma
+[issue](https://github.com/MatheusMed/ScreenPlayStore/issues).
 
-Desligada por padrão. Ao ligar em Configurações, o app pede consentimento e
-passa a enviar uma versão reduzida de cada print, o nome, a descrição e a
-categoria do app. Se a chamada falhar, valem as frases locais.
+## Licença
 
-- **Android, iOS e desktop**: a chave da API da Anthropic fica no armazenamento
-  seguro do sistema.
-- **Web**: a chave nunca vai para o navegador. O app chama um backend seu, que
-  recebe `POST` com JSON (`image` em base64 PNG, `appName`, `description`,
-  `category`, `language`, `screenType`, `used`) e responde
-  `{"phrases": ["...", "..."]}`. `tool/serve_web.dart` já faz isso em
-  `/api/phrases` quando a variável `ANTHROPIC_API_KEY` existe. Ele escuta só na
-  própria máquina; em produção, acrescente autenticação e limite de uso.
+Este projeto ainda não tem uma licença definida. As fontes e os modelos de OCR
+incluídos têm licenças próprias, em [assets/licenses](assets/licenses).
 
-O modelo usado é o `claude-opus-5-6`, que exige retenção de dados de 30 dias na
-Anthropic. Se ele recusar um pedido, a API pode responder com outro modelo Claude
-(`fallbacks`).
+---
 
-## Testes
-
-```sh
-sh tool/check.sh                 # análise e testes, em partes simultâneas
-flutter test --coverage
-dart run tool/coverage.dart 85   # mínimo em domain e application
-(cd rust && cargo test --release)
-```
-
-Os testes não capturam telas e criam as próprias imagens por código.
-
-Motores reais (modelos de OCR, Rust, armazenamento seguro) dentro do app:
-
-```sh
-flutter test integration_test/engines_test.dart -d windows
-```
-
-Tempos de quadro e comparação Dart × Rust, gravados em
-`build/integration_response_data.json`:
-
-```sh
-flutter drive --profile -d windows \
-  --driver=test_driver/integration_test.dart \
-  --target=integration_test/performance_test.dart
-```
-
-Autoteste da web em um Chrome sem janela, com e sem os cabeçalhos:
-
-```sh
-flutter build web --wasm -t tool/web_selftest/main.dart -o build/selftest_wasm
-flutter build web -t tool/web_selftest/main.dart -o build/selftest_js
-dart run tool/web_selftest/run.dart build/selftest_wasm build/selftest_js
-```
-
-## Organização
-
-```
-lib/core        geometria, cores e cache, sem Flutter
-lib/features    uma pasta por funcionalidade, em presentation, application,
-                domain e infrastructure
-  specs         regras da Google Play em um único arquivo e o validador
-  document      ShotDocument, histórico e geometria
-  render        paintShot, usado na prévia, na miniatura e no arquivo final
-rust            núcleo de imagem (nativo e WebAssembly)
-```
-
-- Textos da interface: edite `tool/l10n.tsv` e rode `dart run tool/gen_arb.dart`.
-- Modelos e banco: `dart run build_runner build` depois de alterar as classes.
-- Regras da loja: `lib/features/specs/domain/play_store_specs.dart`, com a data
-  da última conferência.
-
-As escolhas técnicas, os números medidos e o que não pôde ser verificado estão em
-[docs/DECISOES.md](docs/DECISOES.md).
+Projeto independente, sem vínculo com o Google. Google Play é uma marca da Google LLC.

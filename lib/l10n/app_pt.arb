@@ -371,7 +371,7 @@
   "size": "Tamanho",
   "weight": "Peso",
   "color": "Cor",
-  "alignment": "Alinhamento",
+  "alignment": "Alinhamento das linhas",
   "alignLeft": "À esquerda",
   "alignCenter": "Ao centro",
   "alignRight": "À direita",
@@ -455,5 +455,11 @@
         "type": "int"
       }
     }
-  }
+  },
+  "sizeDown": "Diminuir",
+  "sizeUp": "Aumentar",
+  "placeLeft": "Alinhar à esquerda",
+  "placeCenter": "Alinhar ao centro",
+  "placeRight": "Alinhar à direita",
+  "quickHint": "Toque em um texto ou imagem para ajustar"
 }

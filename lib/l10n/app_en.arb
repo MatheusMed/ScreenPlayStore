@@ -194,7 +194,7 @@
   "size": "Size",
   "weight": "Weight",
   "color": "Color",
-  "alignment": "Alignment",
+  "alignment": "Line alignment",
   "alignLeft": "Left",
   "alignCenter": "Center",
   "alignRight": "Right",
@@ -264,5 +264,11 @@
   "noSelection": "Tap part of the image to edit it.",
   "imageLoadFailed": "Could not open the original image.",
   "opacity": "Opacity",
-  "canvasLabel": "Image {n} being edited"
+  "canvasLabel": "Image {n} being edited",
+  "sizeDown": "Make smaller",
+  "sizeUp": "Make larger",
+  "placeLeft": "Align left",
+  "placeCenter": "Align center",
+  "placeRight": "Align right",
+  "quickHint": "Tap a text or image to adjust it"
 }

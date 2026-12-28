@@ -102,7 +102,7 @@ pausas restantes não foi isolada.
 | Windows | build de release; motores reais e desempenho executados no app |
 | Web (WebAssembly e JavaScript) | build e autoteste no Chrome; Firefox e Safari não testados |
 | Android | build de release do APK; **não executado em aparelho ou emulador** |
-| Linux, macOS e iOS | **não compilados nem executados**: exigem outro sistema; o CI está configurado para compilar, mas ainda não rodou |
+| Linux, macOS e iOS | **não compilados nem executados**: exigem outro sistema; a primeira execução do CI parou antes dos builds, por falta do `clippy`, já corrigida |
 | Galeria, compartilhamento e janelas de arquivos do sistema | testados só com substitutos nos testes |
 | IA em nuvem | testada com respostas simuladas; **nenhuma chamada real foi feita** |
 | 60 fps em celular e notebook comum | **não medido** |

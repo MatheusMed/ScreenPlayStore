@@ -20,6 +20,7 @@ import '../../render/shot_assets.dart';
 import '../application/editor_controller.dart';
 import 'editor_canvas.dart';
 import 'inspector.dart';
+import 'quick_bar.dart';
 
 class EditorScreen extends StatelessWidget {
   const EditorScreen({required this.projectId, required this.itemId, super.key});
@@ -402,6 +403,7 @@ class _EditorState extends ConsumerState<_Editor> {
                         ),
                       ),
                     ),
+                    QuickBar(c),
                     _toolbar(context, generated != null),
                   ],
                 );

@@ -185,6 +185,39 @@ class LayerEditor {
     };
   }
 
+  /// Encosta a camada na margem esquerda ou direita, ou a centraliza. No texto,
+  /// alinha também as linhas entre si.
+  ShotLayer placed(ShotLayer l, TextAlignment side) {
+    final layer = l is TextLayer ? l.copyWith(align: side) : l;
+    final b = frameOf(layer)?.bounds;
+    if (b == null) return l;
+    // Camadas largas usam margem menor, para os três lados serem distintos.
+    final margin = math.min(w * 0.06, math.max(0.0, (w - b.w) / 4));
+    return moved(
+      layer,
+      switch (side) {
+        TextAlignment.left => margin - b.x,
+        TextAlignment.center => w / 2 - b.cx,
+        TextAlignment.right => w - margin - b.right,
+      },
+      0,
+    );
+  }
+
+  /// Um passo maior ou menor: 4 px na fonte ou 2% na largura do print.
+  ShotLayer stepped(ShotLayer l, int direction) => switch (l) {
+    final TextLayer t => t.copyWith(
+      fontSize: (((t.fontSize * w).round() + 4 * direction) / w).clamp(
+        0.012,
+        0.4,
+      ),
+    ),
+    final ScreenshotLayer s => s.copyWith(
+      width: (s.width + 0.02 * direction).clamp(0.08, 3.0),
+    ),
+    _ => l,
+  };
+
   ShotLayer centered(ShotLayer l, {required bool horizontal}) {
     final b = frameOf(l)?.bounds;
     if (b == null) return l;

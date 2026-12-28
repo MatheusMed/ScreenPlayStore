@@ -35,6 +35,38 @@ void main() {
   setUpAll(loadAppFonts);
 
   group('regras', () {
+    test('alinhar encosta texto e print nas margens ou centraliza', () {
+      final e = LayerEditor(_doc(), _m);
+      for (final id in ['text', 'shot', 'box']) {
+        for (final side in TextAlignment.values) {
+          final l = e.placed(e.doc.layer(id)!, side);
+          final b = LayerEditor(e.doc.replaceLayer(l), _m).frameOf(l)!.bounds;
+          final (got, want) = switch (side) {
+            TextAlignment.left => (b.x, 1080 * 0.06),
+            TextAlignment.center => (b.cx, 540.0),
+            TextAlignment.right => (b.right, 1080 * 0.94),
+          };
+          // Sombras e arredondamento de fonte não entram na conta.
+          expect(got, closeTo(want, 45), reason: '$id $side');
+          if (l is TextLayer) expect(l.align, side);
+        }
+      }
+    });
+
+    test('passos de tamanho vão e voltam e param no limite', () {
+      final e = LayerEditor(_doc(), _m);
+      final text = e.doc.layer('text')! as TextLayer;
+      final less = e.stepped(text, -1) as TextLayer;
+      expect(less.fontSize * 1080, closeTo((text.fontSize * 1080).round() - 4, 0.01));
+      ShotLayer l = text;
+      for (var i = 0; i < 200; i++) {
+        l = e.stepped(l, -1);
+      }
+      expect((l as TextLayer).fontSize, 0.012);
+      final shot = e.stepped(e.doc.layer('shot')!, 1) as ScreenshotLayer;
+      expect(shot.width, closeTo(0.52, 1e-9));
+    });
+
     test('toque escolhe a camada certa e respeita bloqueio e visibilidade', () {
       final e = LayerEditor(_doc(), _m);
       expect(e.hitTest(540, 1150), 'hl');

@@ -478,6 +478,14 @@ class _TextPanelState extends State<_TextPanel> {
           decoration: InputDecoration(labelText: t.textContent),
           onChanged: (s) => c.previewLayer(l.copyWith(text: s)),
         ),
+        _Slider(
+          label: t.size,
+          value: l.fontSize,
+          min: 0.012,
+          max: 0.2,
+          controller: c,
+          onChanged: (v) => l.copyWith(fontSize: v),
+        ),
         if (l.suggestions.isNotEmpty) ...[
           _Title(t.suggestions),
           for (final s in l.suggestions)
@@ -516,14 +524,6 @@ class _TextPanelState extends State<_TextPanel> {
             TextAlignment.right => t.alignRight,
           },
           onChanged: (a) => c.applyLayer(l.copyWith(align: a)),
-        ),
-        _Slider(
-          label: t.size,
-          value: l.fontSize,
-          min: 0.015,
-          max: 0.2,
-          controller: c,
-          onChanged: (v) => l.copyWith(fontSize: v),
         ),
         _Slider(
           label: t.letterSpacing,

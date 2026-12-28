@@ -1,5 +1,6 @@
 [toolchain]
 channel = "1.100.1"
+components = ["clippy"]
 targets = [
   "armv7-linux-androideabi",
   "aarch64-linux-android",

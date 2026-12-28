@@ -192,7 +192,7 @@ font	Fonte	Font
 size	Tamanho	Size
 weight	Peso	Weight
 color	Cor	Color
-alignment	Alinhamento	Alignment
+alignment	Alinhamento das linhas	Line alignment
 alignLeft	À esquerda	Left
 alignCenter	Ao centro	Center
 alignRight	À direita	Right
@@ -263,3 +263,9 @@ noSelection	Toque em uma parte da imagem para editar.	Tap part of the image to e
 imageLoadFailed	Não foi possível abrir a imagem original.	Could not open the original image.
 opacity	Opacidade	Opacity
 canvasLabel(n:int)	Imagem {n} em edição	Image {n} being edited
+sizeDown	Diminuir	Make smaller
+sizeUp	Aumentar	Make larger
+placeLeft	Alinhar à esquerda	Align left
+placeCenter	Alinhar ao centro	Align center
+placeRight	Alinhar à direita	Align right
+quickHint	Toque em um texto ou imagem para ajustar	Tap a text or image to adjust it

@@ -54,6 +54,10 @@ class _EditorCanvasState extends State<EditorCanvas> {
   Offset _startImage = Offset.zero;
   ViewTransform _startView = const ViewTransform();
   Offset _startFocal = Offset.zero;
+
+  /// Onde o dedo encostou. O gesto só é reconhecido alguns pixels depois, já
+  /// fora da alça que a pessoa quis pegar.
+  Offset? _down;
   String? _editingText;
 
   EditorController get c => widget.controller;
@@ -99,7 +103,9 @@ class _EditorCanvasState extends State<EditorCanvas> {
   }
 
   void _start(ScaleStartDetails d, Rect base) {
-    final p = d.localFocalPoint;
+    final p = d.pointerCount == 1
+        ? _down ?? d.localFocalPoint
+        : d.localFocalPoint;
     _startFocal = p;
     _startView = widget.view.value;
     _startImage = _toImage(p, base);
@@ -244,6 +250,7 @@ class _EditorCanvasState extends State<EditorCanvas> {
       final area = constraints.biggest;
       final base = _base(area);
       return Listener(
+        onPointerDown: (e) => _down = e.localPosition,
         onPointerSignal: (e) {
           if (e is PointerScrollEvent) {
             GestureBinding.instance.pointerSignalResolver.register(e, (_) {
@@ -545,7 +552,12 @@ class _InlineTextState extends State<_InlineText> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: widget.controller.live,
+    builder: (context, _) => _field(context),
+  );
+
+  Widget _field(BuildContext context) {
     final t = _layer;
     if (t == null) return const SizedBox.shrink();
     final w = widget.size.width;

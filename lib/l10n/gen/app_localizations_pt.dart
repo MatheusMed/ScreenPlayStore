@@ -681,7 +681,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get color => 'Cor';
 
   @override
-  String get alignment => 'Alinhamento';
+  String get alignment => 'Alinhamento das linhas';
 
   @override
   String get alignLeft => 'À esquerda';
@@ -896,4 +896,22 @@ class AppLocalizationsPt extends AppLocalizations {
   String canvasLabel(int n) {
     return 'Imagem $n em edição';
   }
+
+  @override
+  String get sizeDown => 'Diminuir';
+
+  @override
+  String get sizeUp => 'Aumentar';
+
+  @override
+  String get placeLeft => 'Alinhar à esquerda';
+
+  @override
+  String get placeCenter => 'Alinhar ao centro';
+
+  @override
+  String get placeRight => 'Alinhar à direita';
+
+  @override
+  String get quickHint => 'Toque em um texto ou imagem para ajustar';
 }

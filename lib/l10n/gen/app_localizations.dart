@@ -1262,7 +1262,7 @@ abstract class AppLocalizations {
   /// No description provided for @alignment.
   ///
   /// In pt, this message translates to:
-  /// **'Alinhamento'**
+  /// **'Alinhamento das linhas'**
   String get alignment;
 
   /// No description provided for @alignLeft.
@@ -1684,6 +1684,42 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Imagem {n} em edição'**
   String canvasLabel(int n);
+
+  /// No description provided for @sizeDown.
+  ///
+  /// In pt, this message translates to:
+  /// **'Diminuir'**
+  String get sizeDown;
+
+  /// No description provided for @sizeUp.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aumentar'**
+  String get sizeUp;
+
+  /// No description provided for @placeLeft.
+  ///
+  /// In pt, this message translates to:
+  /// **'Alinhar à esquerda'**
+  String get placeLeft;
+
+  /// No description provided for @placeCenter.
+  ///
+  /// In pt, this message translates to:
+  /// **'Alinhar ao centro'**
+  String get placeCenter;
+
+  /// No description provided for @placeRight.
+  ///
+  /// In pt, this message translates to:
+  /// **'Alinhar à direita'**
+  String get placeRight;
+
+  /// No description provided for @quickHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Toque em um texto ou imagem para ajustar'**
+  String get quickHint;
 }
 
 class _AppLocalizationsDelegate
